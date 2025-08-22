@@ -1,9 +1,11 @@
-import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
+import {
+  createRouter,
+  createWebHistory,
+  type RouteRecordRaw,
+} from 'vue-router'
 
-const MainLayout = (): Promise<typeof import('@/app/layouts/MainLayout.vue')> =>
-  import('@/app/layouts/MainLayout.vue')
-const AppHome = (): Promise<typeof import('@/app/views/AppHome.vue')> =>
-  import('@/app/views/AppHome.vue')
+const MainLayout = () => import('@/app/layouts/MainLayout.vue')
+const AppHome = () => import('@/app/views/AppHome.vue')
 
 const routes: RouteRecordRaw[] = [
   {
