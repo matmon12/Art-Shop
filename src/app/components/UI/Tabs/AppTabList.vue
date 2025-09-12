@@ -270,6 +270,7 @@ provide(TabListInjectionKey, {
   flex-direction: row;
   background-color: var(--tabs-tablist-background);
   width: max-content;
+  height: 100%;
 
   &::after {
     content: '';
