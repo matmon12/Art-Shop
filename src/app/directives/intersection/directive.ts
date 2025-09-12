@@ -1,6 +1,6 @@
-import type {IntersectionDirective} from "./types"
+import type { IntersectionDirective } from './types'
 
-export default <IntersectionDirective> {
+export default <IntersectionDirective>{
   mounted(el, binding) {
     const options: IntersectionObserverInit = {
       rootMargin: '0px',
@@ -16,5 +16,5 @@ export default <IntersectionDirective> {
 
     const observer = new IntersectionObserver(callback, options)
     observer.observe(el)
-  }
+  },
 }

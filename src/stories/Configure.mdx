@@ -1,0 +1,364 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+import Github from './assets/github.svg'
+import Discord from './assets/discord.svg'
+import Youtube from './assets/youtube.svg'
+import Tutorials from './assets/tutorials.svg'
+import Styling from './assets/styling.png'
+import Context from './assets/context.png'
+import Assets from './assets/assets.png'
+import Docs from './assets/docs.png'
+import Share from './assets/share.png'
+import FigmaPlugin from './assets/figma-plugin.png'
+import Testing from './assets/testing.png'
+import Accessibility from './assets/accessibility.png'
+import Theming from './assets/theming.png'
+import AddonLibrary from './assets/addon-library.png'
+
+export const RightArrow = () => (
+  <svg
+    viewBox="0 0 14 14"
+    width="8px"
+    height="14px"
+    style={{
+      marginLeft: '4px',
+      display: 'inline-block',
+      shapeRendering: 'inherit',
+      verticalAlign: 'middle',
+      fill: 'currentColor',
+      'path fill': 'currentColor',
+    }}
+  >
+    <path d="m11.1 7.35-5.5 5.5a.5.5 0 0 1-.7-.7L10.04 7 4.9 1.85a.5.5 0 1 1 .7-.7l5.5 5.5c.2.2.2.5 0 .7Z" />
+  </svg>
+)
+
+<Meta title="Configure your project" />
+
+<div className="sb-container">
+  <div className='sb-section-title'>
+    # Configure your project
+
+    Поскольку Storybook работает отдельно от вашего приложения, его нужно настроить под ваш стек и окружение. Ниже вы найдете руководства по настройке Storybook с популярными фреймворками и инструментами. Если возникнут трудности, узнайте, как получить помощь от нашего сообщества.
+
+  </div>
+  <div className="sb-section">
+    <div className="sb-section-item">
+      <img
+        src={Styling}
+        alt="Стена логотипов, представляющих разные технологии стилизации"
+      />
+      <h4 className="sb-section-item-heading">Добавьте стили и CSS</h4>
+      <p className="sb-section-item-paragraph">Как и в веб‑приложениях, есть много способов подключить CSS в Storybook. Узнайте больше о настройке стилей в Storybook.</p>
+      <a
+        href="https://storybook.js.org/docs/configure/styling-and-css/?renderer=vue&ref=configure"
+        target="_blank"
+      >Узнать больше<RightArrow /></a>
+    </div>
+    <div className="sb-section-item">
+      <img
+        src={Context}
+        alt="Абстракция, представляющая композицию данных для компонента"
+      />
+      <h4 className="sb-section-item-heading">Предоставьте контекст и моки</h4>
+      <p className="sb-section-item-paragraph">Часто история не рендерится, потому что компонент ожидает определённое окружение или контекст (например, провайдер темы).</p>
+      <a
+        href="https://storybook.js.org/docs/writing-stories/decorators/?renderer=vue&ref=configure#context-for-mocking"
+        target="_blank"
+      >Узнать больше<RightArrow /></a>
+    </div>
+    <div className="sb-section-item">
+      <img src={Assets} alt="Представление типографики и графических ресурсов" />
+      <div>
+        <h4 className="sb-section-item-heading">Загрузите ассеты и ресурсы</h4>
+        <p className="sb-section-item-paragraph">Чтобы подключать статические файлы (например, шрифты) к проектам и историям, используйте опцию конфигурации `staticDirs`, чтобы указать папки, загружаемые при старте Storybook.</p>
+        <a
+          href="https://storybook.js.org/docs/configure/images-and-assets/?renderer=vue&ref=configure"
+          target="_blank"
+        >Узнать больше<RightArrow /></a>
+      </div>
+    </div>
+  </div>
+</div>
+<div className="sb-container">
+  <div className='sb-section-title'>
+    # Делайте больше со Storybook
+
+    Теперь, когда вы знаете основы, изучите другие возможности Storybook, которые улучшат ваш опыт. Этот список — лишь отправная точка. Вы можете настраивать Storybook множеством способов под свои задачи.
+
+  </div>
+
+  <div className="sb-section">
+    <div className="sb-features-grid">
+      <div className="sb-grid-item">
+        <img src={Docs} alt="Скриншот с тегом autodocs, указывающим на созданную страницу документации" />
+        <h4 className="sb-section-item-heading">Autodocs</h4>
+        <p className="sb-section-item-paragraph">Автоматически генерируйте живую интерактивную справочную документацию из ваших компонентов и историй.</p>
+        <a
+          href="https://storybook.js.org/docs/writing-docs/autodocs/?renderer=vue&ref=configure"
+          target="_blank"
+        >Узнать больше<RightArrow /></a>
+      </div>
+      <div className="sb-grid-item">
+        <img src={Share} alt="Окно браузера с опубликованным Storybook по адресу chromatic.com" />
+        <h4 className="sb-section-item-heading">Публикация в Chromatic</h4>
+        <p className="sb-section-item-paragraph">Публикуйте свой Storybook для обзора и совместной работы всей команды.</p>
+        <a
+          href="https://storybook.js.org/docs/sharing/publish-storybook/?renderer=vue&ref=configure#publish-storybook-with-chromatic"
+          target="_blank"
+        >Узнать больше<RightArrow /></a>
+      </div>
+      <div className="sb-grid-item">
+        <img src={FigmaPlugin} alt="Окна с плагином Storybook в Figma" />
+        <h4 className="sb-section-item-heading">Плагин Figma</h4>
+        <p className="sb-section-item-paragraph">Встраивайте истории в Figma, чтобы сопоставлять дизайн и живую реализацию в одном месте.</p>
+        <a
+          href="https://storybook.js.org/docs/sharing/design-integrations/?renderer=vue&ref=configure#embed-storybook-in-figma-with-the-plugin"
+          target="_blank"
+        >Узнать больше<RightArrow /></a>
+      </div>
+      <div className="sb-grid-item">
+        <img src={Testing} alt="Скриншот пройденных и упавших тестов" />
+        <h4 className="sb-section-item-heading">Тестирование</h4>
+        <p className="sb-section-item-paragraph">Используйте истории, чтобы тестировать компонент во всех вариациях, каким бы сложным он ни был.</p>
+        <a
+          href="https://storybook.js.org/docs/writing-tests/?renderer=vue&ref=configure"
+          target="_blank"
+        >Узнать больше<RightArrow /></a>
+      </div>
+      <div className="sb-grid-item">
+        <img src={Accessibility} alt="Скриншот результатов проверок доступности" />
+        <h4 className="sb-section-item-heading">Доступность</h4>
+        <p className="sb-section-item-paragraph">Автоматически проверяйте компоненты на проблемы доступности в процессе разработки.</p>
+        <a
+          href="https://storybook.js.org/docs/writing-tests/accessibility-testing/?renderer=vue&ref=configure"
+          target="_blank"
+        >Узнать больше<RightArrow /></a>
+      </div>
+      <div className="sb-grid-item">
+        <img src={Theming} alt="Скриншот Storybook в светлой и тёмной теме" />
+        <h4 className="sb-section-item-heading">Темизация</h4>
+        <p className="sb-section-item-paragraph">Настройте тему интерфейса Storybook под ваш проект.</p>
+        <a
+          href="https://storybook.js.org/docs/configure/theming/?renderer=vue&ref=configure"
+          target="_blank"
+        >Узнать больше<RightArrow /></a>
+      </div>
+    </div>
+  </div>
+</div>
+<div className='sb-addon'>
+  <div className='sb-addon-text'>
+    <h4>Аддоны</h4>
+    <p className="sb-section-item-paragraph">Интегрируйте ваши инструменты со Storybook, чтобы связать рабочие процессы.</p>
+    <a
+        href="https://storybook.js.org/addons/?ref=configure"
+        target="_blank"
+      >Все аддоны<RightArrow /></a>
+  </div>
+  <div className='sb-addon-img'>
+    <img src={AddonLibrary} alt="Интегрируйте ваши инструменты со Storybook, чтобы связать рабочие процессы." />
+  </div>
+</div>
+
+<div className="sb-section sb-socials">
+    <div className="sb-section-item">
+      <img src={Github} alt="Логотип GitHub" className="sb-explore-image"/>
+      Присоединяйтесь к нашим контрибьюторам, создающим будущее UI‑разработки.
+
+      <a
+        href="https://github.com/storybookjs/storybook"
+        target="_blank"
+      >Поставьте звезду на GitHub<RightArrow /></a>
+    </div>
+    <div className="sb-section-item">
+      <img src={Discord} alt="Логотип Discord" className="sb-explore-image"/>
+      <div>
+        Получайте поддержку и общайтесь с фронтенд‑разработчиками.
+
+        <a
+          href="https://discord.gg/storybook"
+          target="_blank"
+        >Вступить на сервер Discord<RightArrow /></a>
+      </div>
+    </div>
+    <div className="sb-section-item">
+      <img src={Youtube} alt="Логотип YouTube" className="sb-explore-image"/>
+      <div>
+        Смотрите учебники, превью функций и интервью.
+
+        <a
+          href="https://www.youtube.com/@chromaticui"
+          target="_blank"
+        >Смотреть на YouTube<RightArrow /></a>
+      </div>
+    </div>
+    <div className="sb-section-item">
+      <img src={Tutorials} alt="Книга" className="sb-explore-image"/>
+      <p>Следуйте пошаговым руководствам по ключевым процессам.</p>
+
+      <a
+          href="https://storybook.js.org/tutorials/?ref=configure"
+          target="_blank"
+        >Все учебники<RightArrow /></a>
+    </div>
+
+</div>
+
+<style>
+  {`
+  .sb-container {
+    margin-bottom: 48px;
+  }
+
+  .sb-section {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  img {
+    object-fit: cover;
+  }
+
+  .sb-section-title {
+    margin-bottom: 32px;
+  }
+
+  .sb-section a:not(h1 a, h2 a, h3 a) {
+    font-size: 14px;
+  }
+
+  .sb-section-item, .sb-grid-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sb-section-item-heading {
+    padding-top: 20px !important;
+    padding-bottom: 5px !important;
+    margin: 0 !important;
+  }
+  .sb-section-item-paragraph {
+    margin: 0;
+    padding-bottom: 10px;
+  }
+
+  .sb-chevron {
+    margin-left: 5px;
+  }
+
+  .sb-features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 32px 20px;
+  }
+
+  .sb-socials {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .sb-socials p {
+    margin-bottom: 10px;
+  }
+
+  .sb-explore-image {
+    max-height: 32px;
+    align-self: flex-start;
+  }
+
+  .sb-addon {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: #EEF3F8;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    background: #EEF3F8;
+    height: 180px;
+    margin-bottom: 48px;
+    overflow: hidden;
+  }
+
+  .sb-addon-text {
+    padding-left: 48px;
+    max-width: 240px;
+  }
+
+  .sb-addon-text h4 {
+    padding-top: 0px;
+  }
+
+  .sb-addon-img {
+    position: absolute;
+    left: 345px;
+    top: 0;
+    height: 100%;
+    width: 200%;
+    overflow: hidden;
+  }
+
+  .sb-addon-img img {
+    width: 650px;
+    transform: rotate(-15deg);
+    margin-left: 40px;
+    margin-top: -72px;
+    box-shadow: 0 0 1px rgba(255, 255, 255, 0);
+    backface-visibility: hidden;
+  }
+
+  @media screen and (max-width: 800px) {
+    .sb-addon-img {
+      left: 300px;
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .sb-section {
+      flex-direction: column;
+    }
+
+    .sb-features-grid {
+      grid-template-columns: repeat(1, 1fr);
+    }
+
+    .sb-socials {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sb-addon {
+      height: 280px;
+      align-items: flex-start;
+      padding-top: 32px;
+      overflow: hidden;
+    }
+
+    .sb-addon-text {
+      padding-left: 24px;
+    }
+
+    .sb-addon-img {
+      right: 0;
+      left: 0;
+      top: 130px;
+      bottom: 0;
+      overflow: hidden;
+      height: auto;
+      width: 124%;
+    }
+
+    .sb-addon-img img {
+      width: 1200px;
+      transform: rotate(-12deg);
+      margin-left: 0;
+      margin-top: 48px;
+      margin-bottom: -40px;
+      margin-left: -24px;
+    }
+  }
+  `}
+</style>

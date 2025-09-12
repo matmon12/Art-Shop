@@ -1,4 +1,112 @@
 :root {
+  // main
+  --main-color: var(--white);
+  --ground-back: var(--neutral-900);
+  --prime-color: #bea87b;
+  --prime-color-light: color-mix(in srgb, var(--prime-color) 100%, #fff 30%);
+  --prime-color-dark: color-mix(in srgb, var(--prime-color) 90%, #000 100%);
+  --secondary-back: var(--neutral-800);
+  --secondary-text-color: var(--zinc-400);
+  --invalid-color: var(--red-400);
+  --disabled-opacity: 0.6;
+
+  // topbar
+  --bar-border-color: var(--zinc-800);
+  --bar-menu-color: var(--main-color);
+  --bar-menu-hover-border-color: var(--zinc-600);
+
+  /////////////////////////////
+  ///// BUTTONS VARIABLES /////
+  /////////////////////////////
+  --button-raised-shadow:
+    0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 2px 2px 0 rgba(0, 0, 0, 0.14),
+    0 1px 5px 0 rgba(0, 0, 0, 0.12);
+
+  // primary
+  --button-primary-filled-color: var(--black);
+  --button-primary-filled-back: var(--prime-color);
+  --button-primary-filled-back-hover: var(--prime-color-light);
+  --button-primary-outlined-color: var(--white);
+  --button-primary-outlined-border-color: var(--prime-color);
+  --button-primary-outlined-back-hover: color-mix(
+    in srgb,
+    var(--prime-color) 10%,
+    transparent 100%
+  );
+  --button-primary-text-color: var(--white);
+  --button-primary-text-color-hover: color-mix(in srgb, var(--prime-color) 50%, #fff 100%);
+
+  // secondary
+  --button-secondary-filled-color: var(--white);
+  --button-secondary-filled-back: var(--secondary-back);
+  --button-secondary-filled-back-hover: var(--neutral-700);
+  --button-secondary-outlined-color: var(--white);
+  --button-secondary-outlined-border-color: var(--neutral-700);
+  --button-secondary-outlined-back-hover: var(--secondary-back);
+
+  // dark
+  --button-contrast-filled-color: var(--white);
+  --button-contrast-filled-back: var(--prime-color-dark);
+  --button-contrast-filled-back-hover: color-mix(in srgb, var(--prime-color-dark) 100%, #fff 10%);
+
+  ////////////////////////////
+  ///// BADGE VARIABLES //////
+  ////////////////////////////
+  --badge-primary-back: var(--prime-color);
+  --badge-primary-color: var(--black);
+  --badge-secondary-back: var(--secondary-back);
+  --badge-secondary-color: var(--white);
+  --badge-contrast-back: var(--prime-color-dark);
+  --badge-contrast-color: var(--white);
+  --badge-outline-color: var(--ground-back) ////////////////////////////
+    ///// INPUT VARIABLES //////
+    ////////////////////////////
+    --input-color: var(--main-color);
+  --input-background: var(--ground-back);
+  --input-border-color: var(--neutral-600);
+  --input-hover-border-color: var(--neutral-500);
+  --input-focus-border-color: var(--prime-color);
+  --input-placeholder-color: var(--neutral-400);
+  --input-invalid-border-color: var(--red-300);
+  --input-invalid-placeholder-color: var(--red-400);
+  --input-disabled-background: var(--neutral-700);
+  --input-disabled-color: var(--neutral-400);
+  --input-group-background: var(--secondary-back);
+  --input-group-color: var(--neutral-400);
+  --input-icon-color: var(--neutral-400);
+
+  // filled
+  --input-filled-background: var(--secondary-back);
+  --input-filled-group-background: var(--neutral-700);
+
+  //////////////////////////////
+  //// FORM ITEM VARIABLES /////
+  //////////////////////////////
+  --form-item-label-color: var(--neutral-300);
+
+  //////////////////////////////
+  /////// TABS VARIABLES ///////
+  //////////////////////////////
+  --tabs-tablist-background: var(--ground-back);
+  --tabs-tablist-border-color: var(--zinc-800);
+  --tabs-active-bar-background: var(--prime-color);
+  --tabs-nav-button-background: var(--ground-back);
+  --tabs-nav-button-color: var(--neutral-400);
+  --tabs-nav-button-hover-color: var(--main-color);
+  --tabs-nav-button-shadow-color: color-mix(in srgb, var(--ground-back) 100%, transparent 5%);
+  --tabs-nav-button-focus-ring-color: var(--prime-color);
+  --tabs-tab-background: transparent;
+  --tabs-tab-color: var(--neutral-400);
+  --tabs-tab-hover-color: var(--main-color);
+  --tabs-tab-active-background: transparent;
+  --tabs-tab-active-color: var(--prime-color);
+  --tabs-tab-focus-ring-color: var(--prime-color);
+  --tabs-tabpanel-background: var(--ground-back);
+  --tabs-tabpanel-color: var(--main-color);
+  --tabs-tabpanel-focus-ring-color: var(--prime-color);
+}
+
+:root {
   --white: #ffffff;
   --black: #000000;
 
@@ -297,6 +405,7 @@
   --border-radius-lg: 8px;
   --border-radius-xl: 12px;
   --border-radius-2xl: 15px;
+  --border-radius-full: 9999px;
 }
 
 :root {

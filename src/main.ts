@@ -5,7 +5,7 @@ import Aura from '@primeuix/themes/aura'
 
 import App from '@/app/App.vue'
 import router from '@/app/router/index'
-import directives from "@/app/directives"
+import directives from '@/app/directives'
 import '@/index.scss'
 
 const app = createApp(App)
@@ -18,8 +18,8 @@ app.use(createPinia())
 app.use(router)
 app.use(PrimeVue, {
   theme: {
-    preset: Aura
-  }
+    preset: Aura,
+  },
 })
 
 app.mount('#app')

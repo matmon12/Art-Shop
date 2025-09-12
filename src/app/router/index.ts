@@ -1,19 +1,49 @@
-import {
-  createRouter,
-  createWebHistory,
-  type RouteRecordRaw,
-} from 'vue-router'
+import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
 
-const MainLayout = () => import('@/app/layouts/MainLayout.vue')
-const AppHome = () => import('@/app/views/AppHome.vue')
+const views = {
+  MainLayout: () => import('@/app/layouts/MainLayout.vue'),
+  HomePage: () => import('@/app/views/HomePage.vue'),
+  CatalogPage: () => import('@/catalog/views/CatalogPage.vue'),
+  CategoryPage: () => import('@/catalog/views/CategoryPage.vue'),
+  ContactsPage: () => import('@/app/views/ContactsPage.vue'),
+  DeliveryPage: () => import('@/app/views/DeliveryPage.vue'),
+  PaymentPage: () => import('@/app/views/PaymentPage.vue'),
+} as const
 
 const routes: RouteRecordRaw[] = [
   {
-    path: '/starter-pack/',
+    path: '/',
     name: 'MainLayout',
-    alias: '/',
-    component: MainLayout,
-    children: [{ path: '', name: 'AppHome', component: AppHome }],
+    component: views.MainLayout,
+    children: [
+      { path: '', name: 'HomePage', component: views.HomePage },
+      {
+        path: 'catalog',
+        name: 'CatalogPage',
+        component: views.CatalogPage,
+      },
+      {
+        path: 'catalog/:category',
+        name: 'CategoryPage',
+        component: views.CategoryPage,
+        props: true,
+      },
+      {
+        path: 'contacts',
+        name: 'ContactsPage',
+        component: views.ContactsPage,
+      },
+      {
+        path: 'delivery',
+        name: 'DeliveryPage',
+        component: views.DeliveryPage,
+      },
+      {
+        path: 'payment',
+        name: 'PaymentPage',
+        component: views.PaymentPage,
+      },
+    ],
   },
 ]
 
@@ -23,3 +53,5 @@ const router = createRouter({
 })
 
 export default router
+
+export type RouteNames = keyof typeof views

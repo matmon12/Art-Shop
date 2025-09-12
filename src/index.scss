@@ -1,5 +1,11 @@
-@use "app/styles/reset";
-@use "app/styles/fonts";
-@use "app/styles/style";
-@use "app/styles/vars";
-@use "app/styles/adaptive";
+@use 'app/styles/reset';
+@use 'app/styles/fonts';
+@use 'app/styles/style';
+@use 'app/styles/vars';
+@use 'app/styles/adaptive';
+
+// search
+@use 'search/styles/vars' as *;
+
+// cart
+@use 'cart/styles/vars' as *;

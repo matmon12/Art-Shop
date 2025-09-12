@@ -1,16 +1,49 @@
-.container{
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 0.875rem;
+  overflow-y: auto;
+  color: var(--main-color);
+  background-color: var(--ground-back);
+}
+
+main {
+  flex-grow: 1;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
   max-width: 1300px;
   padding: 0 10px;
   margin: 0 auto;
 }
 
-body{
-  background-color: var(--black);
-  color: var(--white);
-  font-size: 14px;
-  overflow-y: auto;
+a {
+  color: var(--main-color);
 }
 
-a {
-  color: var(--white);
+// transitions
+.zoom-in-top-enter-active,
+.zoom-in-top-leave-active {
+  opacity: 1;
+  transform: scaleY(1);
+  transform-origin: center top;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.zoom-in-top-enter-from,
+.zoom-in-top-leave-to {
+  opacity: 0;
+  transform: scaleY(0);
 }

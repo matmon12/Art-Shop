@@ -1,6 +1,6 @@
-import directive from "./directive"
+import directive from './directive'
 
 export default {
   ...directive,
-  name: 'intersection' as const
+  name: 'intersection' as const,
 }

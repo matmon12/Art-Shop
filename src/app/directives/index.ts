@@ -1,5 +1,3 @@
-import intersection from "./intersection"
+import intersection from './intersection'
 
-export default [
-  intersection
-]
+export default [intersection]

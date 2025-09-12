@@ -32,3 +32,6 @@ coverage
 
 # New
 .env
+
+*storybook.log
+storybook-static
