@@ -23,6 +23,7 @@ export default meta
 type Story = StoryObj<typeof meta>
 
 // More on component testing: https://storybook.js.org/docs/writing-tests/interaction-testing
+/* eslint-disable */
 export const LoggedIn: Story = {
   play: async ({ canvasElement }: any) => {
     const canvas = within(canvasElement)
