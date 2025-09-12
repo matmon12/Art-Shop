@@ -22,3 +22,4 @@ export interface ButtonEmits {
 }
 
 export type ButtonClasses = (string | { [key: string]: boolean })[]
+

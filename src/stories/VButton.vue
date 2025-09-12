@@ -1,5 +1,5 @@
 <template>
-  <button type="button" :class="classes" @click="onClick" :style="style">{{ label }}</button>
+  <button type="button" :class="classes" :style="style" @click="onClick">{{ label }}</button>
 </template>
 
 <script lang="ts" setup>
@@ -9,6 +9,7 @@ import './button.css'
 
 const props = withDefaults(
   defineProps<{
+
     /**
      * The label of the button
      */
@@ -25,8 +26,9 @@ const props = withDefaults(
      * background color of the button
      */
     backgroundColor?: string
+
   }>(),
-  { primary: false },
+  { primary: false, size: 'large', backgroundColor: 'transparent' },
 )
 
 const emit = defineEmits<{
